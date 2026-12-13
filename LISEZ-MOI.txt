@@ -1,8 +1,0 @@
-VÉTALYNE SHOP — VERSION 42 ARTICLES
-
-Ouvrir index.html pour prévisualiser le site.
-Les filtres Catégorie et Marque fonctionnent ensemble : chaque sélection affiche uniquement les articles correspondants.
-Marques présentes : C.P. Company, Stone Island, Apple, Salomon, Under Armour, On, ASICS, Adidas, Nike, Saucony, Chanel et Parajumpers.
-Catégories présentes : Haut, Bas, Ensemble, Bonnet, Chaussure et AirPods.
-
-Avant toute vente, compléter les prix, tailles, stocks, livraison, coordonnées et informations légales. Vérifier l'authenticité et la provenance des produits de marque avec des factures fournisseurs. Les images ne prouvent pas l'authenticité.
